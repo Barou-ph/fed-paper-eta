@@ -1,0 +1,5 @@
+gnn-traffic-env/
+__pycache__/
+*.pyc
+.env
+.vscode/
